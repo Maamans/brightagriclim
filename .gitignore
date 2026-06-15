@@ -1,0 +1,8 @@
+uploads/products/*
+!uploads/products/.gitkeep
+
+config/database.local.php
+install.php
+
+.DS_Store
+Thumbs.db
